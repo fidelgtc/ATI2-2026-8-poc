@@ -131,3 +131,8 @@ $RECYCLE.BIN/
 .directory
 .Trash-*
 .nfs*
+
+# Gradle (reto 3)
+.gradle/
+build/
+out/

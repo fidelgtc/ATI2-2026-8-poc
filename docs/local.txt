@@ -1,0 +1,4 @@
+GET http://localhost:18080/hola
+HTTP 200
+¡Hola desde mi IDE con Java y Gradle Fidel Toro!
+Tomcat started on port 18080 (http) with context path '/'

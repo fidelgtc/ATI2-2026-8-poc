@@ -1,0 +1,4 @@
+GET http://localhost:18080/hola
+HTTP 200
+¡Hola mundo, ahora desde Docker Fidel Toro!
+ati2-fidel-reto3  Up 16 seconds  127.0.0.1:18080->8080/tcp

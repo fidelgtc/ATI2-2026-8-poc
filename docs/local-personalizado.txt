@@ -1,0 +1,4 @@
+GET http://localhost:18080/hola
+HTTP 200
+¡Hola mundo, ahora desde Docker Fidel Toro!
+Tomcat started on port 18080 (http) with context path '/'
